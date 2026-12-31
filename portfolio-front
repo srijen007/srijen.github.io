@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SRIJEN R - Engineering Portfolio</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#09111b;color:#edf4f5;line-height:1.65}
+a{color:inherit;text-decoration:none}
+.wrap{width:88%;max-width:1120px;margin:auto}
+header{height:80px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #263b49}
+.logo{font-weight:bold;font-size:20px;letter-spacing:1px}
+.logo span{color:#65e0cf;font-size:13px}
+nav{display:flex;gap:30px}
+nav a{color:#a6b5bf}
+nav a:hover{color:#65e0cf}
+.hero{min-height:570px;display:flex;align-items:center;justify-content:space-between;gap:40px}
+.eyebrow{color:#65e0cf;font-size:12px;letter-spacing:2px}
+h1{font-size:60px;line-height:1.15;margin:20px 0}
+h1 span,h2 span{color:#65e0cf}
+.hero p{color:#a6b5bf;margin-bottom:25px}
+.btn{display:inline-block;background:#65e0cf;color:#09111b;padding:12px 22px;border-radius:4px;font-weight:bold}
+.chip{width:240px;height:240px;border:2px solid #65e0cf;border-radius:15px;display:flex;align-items:center;justify-content:center;text-align:center;box-shadow:0 0 40px #65e0cf33}
+.chip h2{font-size:40px;color:#65e0cf}
+section.content{padding:85px 0;border-top:1px solid #263b49}
+h2.title{font-size:36px;margin-bottom:25px;color:#65e0cf}
+.project{background:#101d2b;padding:30px;border:1px solid #263b49;border-radius:8px;margin-top:20px}
+.project h3{color:#65e0cf;margin-bottom:12px}
+.project p{color:#a6b5bf;margin:10px 0}
+footer{text-align:center;padding:30px;color:#a6b5bf;border-top:1px solid #263b49}
+@media(max-width:700px){
+header{flex-direction:column;height:auto;padding:20px;gap:15px}
+nav{gap:15px}
+.hero{flex-direction:column;text-align:center;padding:70px 0}
+h1{font-size:42px}
+.chip{margin:20px auto}
+}
+</style>
+</head>
+<body>
+
+<header class="wrap">
+<div class="logo">SRIJEN R <span>/ ECE</span></div>
+<nav>
+<a href="#about">About</a>
+<a href="#work">Projects</a>
+<a href="#journey">Journey</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<main>
+<section class="hero wrap">
+<div>
+<div class="eyebrow">ELECTRONICS & COMMUNICATION ENGINEERING</div>
+<p>Hi, I'm Srijen R.</p>
+<h1>Engineering ideas.<br><span>Real-world impact.</span></h1>
+<p>An engineer's mindset. A drive to solve real problems.<br>
+Exploring electronics and communication through hands-on projects.</p>
+<a href="#work" class="btn">Explore My Projects ↗</a>
+</div>
+<div class="chip">
+<div><h2>ECE</h2><p>IDEA → CIRCUIT → IMPACT</p></div>
+</div>
+</section>
+
+<section class="content" id="about">
+<div class="wrap">
+<h2 class="title">About Me</h2>
+<p>I'm Srijen R, pursuing BE in Electronics and Communication Engineering.</p>
+<p>I'm interested in electronics, communication and practical engineering solutions.</p>
+</div>
+</section>
+
+<section class="content" id="work">
+<div class="wrap">
+<h2 class="title">Featured Project</h2>
+<div class="project">
+<h3>Track Gaurd Nexus</h3>
+<h4>Railway Platform Safety Barrier</h4>
+<p>A barrier that rises from beneath the platform when a train approaches and protects passengers near the platform edge.</p>
+<p>Once the train stops, the barrier lowers to allow passengers to board.</p>
+<h4>Project Stages</h4>
+<p>01 - Train approaches: The safety barrier rises.</p>
+<p>02 - Platform edge protected: Passengers are kept away from the tracks.</p>
+<p>03 - Boarding opens: The barrier lowers after the train stops.</p>
+</div>
+</div>
+</section>
+
+<section class="content" id="journey">
+<div class="wrap">
+<h2 class="title">Education & Journey</h2>
+<div class="project">
+<h3>BE - Electronics & Communication Engineering</h3>
+<p>Developing my understanding of electronics, communication and engineering problem-solving.</p>
+</div>
+<div class="project">
+<h3>Project Experience</h3>
+<p>Railway platform safety barrier - applying engineering ideas to passenger protection.</p>
+</div>
+</div>
+</section>
+
+<section class="content" id="contact">
+<div class="wrap">
+<h2 class="title">Let's Connect</h2>
+<p>Have an engineering opportunity or idea to share?</p>
+<p>Email: <a href="mailto:srijenn007@gmail.com">srijenn007@gmail.com</a></p>
+</div>
+</section>
+</main>
+
+<footer>
+© 2026 SRIJEN R | Electronics & Communication Engineering
+</footer>
+
+</body>
+</html>
