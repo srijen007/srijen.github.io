@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#07111f">
+  <title>SRIJEN R | ECE Portfolio</title>
+  <style>
+    :root{--bg:#07111f;--panel:#0d1b2d;--text:#eaf4ff;--muted:#9bb0c7;--cyan:#39e6d0;--blue:#56a8ff;--line:rgba(116,190,220,.18)}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--text);background:radial-gradient(circle at 80% 8%,rgba(34,120,190,.18),transparent 27rem),radial-gradient(circle at 8% 45%,rgba(57,230,208,.08),transparent 24rem),var(--bg);line-height:1.65}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+    header{position:sticky;top:0;z-index:20;background:rgba(7,17,31,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{display:flex;align-items:center;gap:11px;font-weight:800;letter-spacing:.05em}
+    .mark{width:35px;height:35px;display:grid;place-items:center;color:var(--cyan);border:1px solid rgba(57,230,208,.55);border-radius:9px;box-shadow:0 0 25px rgba(57,230,208,.14)}
+    .navlinks{display:flex;gap:25px;color:var(--muted);font-size:.92rem}.navlinks a:hover{color:var(--cyan)}
+    .hero{min-height:660px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:48px;padding:75px 0 85px}
+    .eyebrow{color:var(--cyan);text-transform:uppercase;letter-spacing:.19em;font-size:.75rem;font-weight:800}
+    h1{font-size:clamp(3rem,6vw,5.2rem);line-height:1.04;letter-spacing:-.055em;margin:18px 0}
+    h1 span{color:var(--cyan)}.hero p{color:var(--muted);max-width:600px;font-size:1.08rem}
+    .actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 20px;border-radius:9px;font-weight:750;font-size:.92rem;transition:.2s}
+    .primary{color:#04131b;background:var(--cyan);box-shadow:0 8px 28px rgba(57,230,208,.18)}.primary:hover{transform:translateY(-3px)}
+    .secondary{border:1px solid var(--line);background:rgba(255,255,255,.025)}.secondary:hover{border-color:var(--cyan);color:var(--cyan)}
+    .chip-scene{min-height:385px;position:relative;display:grid;place-items:center;border:1px solid var(--line);border-radius:26px;overflow:hidden;background:linear-gradient(rgba(57,230,208,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(57,230,208,.045) 1px,transparent 1px),linear-gradient(145deg,#10243a,#081525 70%);background-size:25px 25px,25px 25px,auto;box-shadow:0 0 28px rgba(57,230,208,.12)}
+    .chip-scene:before,.chip-scene:after{content:"";position:absolute;border:1px solid rgba(57,230,208,.18);border-radius:50%;width:290px;height:290px}.chip-scene:after{width:360px;height:360px;border-style:dashed}
+    .chip{position:relative;z-index:2;width:190px;height:190px;display:grid;place-items:center;border:2px solid var(--cyan);border-radius:22px;background:linear-gradient(145deg,#163b4d,#091827);box-shadow:0 0 0 12px rgba(57,230,208,.055),0 0 60px rgba(57,230,208,.23)}
+    .chip:before{content:"";position:absolute;inset:13px;border:1px dashed rgba(57,230,208,.45);border-radius:13px}
+    .chip-label{text-align:center;color:var(--cyan);font-weight:900;letter-spacing:.1em;font-size:1.4rem}.chip-label small{display:block;color:#b8d4e5;font-size:.65rem;letter-spacing:.2em;margin-top:7px}
+    .float{position:absolute;z-index:3;padding:7px 11px;border:1px solid var(--line);border-radius:7px;background:#0b1b2c;color:#b8d4e5;font: .7rem ui-monospace,monospace}.f1{top:17%;left:7%}.f2{bottom:16%;right:7%}
+    section{padding:78px 0}.section-head{margin-bottom:28px}.section-head h2{font-size:clamp(1.9rem,4vw,2.7rem);letter-spacing:-.035em;margin-top:8px}.section-head p{color:var(--muted);max-width:670px;margin-top:8px}
+    .grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}.panel{background:linear-gradient(145deg,rgba(16,36,58,.92),rgba(10,25,42,.92));border:1px solid var(--line);border-radius:16px;padding:27px}
+    .panel p{color:var(--muted)}.mini{color:var(--cyan);font:700 .75rem ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;margin-bottom:12px}
+    .interest-list{display:grid;grid-template-columns:1fr 1fr;gap:11px;margin-top:16px}.interest{padding:12px;border:1px solid var(--line);border-radius:9px;color:#d5e8f7;font-size:.9rem;background:rgba(255,255,255,.02)}.interest b{color:var(--cyan);margin-right:7px}
+    .project{display:grid;grid-template-columns:.85fr 1.15fr;gap:27px;align-items:center}
+    .project-art{min-height:265px;border-radius:14px;border:1px solid var(--line);background:linear-gradient(135deg,rgba(57,230,208,.12),transparent 55%),#091827;display:grid;place-items:center;overflow:hidden}
+    .project-art svg{width:85%;max-width:350px}.project-copy h3{font-size:1.55rem;margin-bottom:10px}.project-copy p{color:var(--muted)}
+    .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.tags span{border:1px solid rgba(57,230,208,.22);color:var(--cyan);border-radius:99px;padding:5px 10px;font-size:.75rem}
+    .contact{text-align:center;padding:43px 25px}.contact p{max-width:580px;margin:10px auto 22px}
+    footer{border-top:1px solid var(--line);padding:23px 0;color:#8299b1;font-size:.82rem;text-align:center}
+    @media(max-width:800px){.hero{grid-template-columns:1fr;min-height:auto;padding-top:60px}.chip-scene{min-height:320px}.grid,.project{grid-template-columns:1fr}}
+    @media(max-width:520px){.wrap{width:calc(100% - 28px)}nav{min-height:64px}.brand{font-size:.82rem}.navlinks{gap:12px;font-size:.78rem}.hero{gap:30px;padding:52px 0 60px}.chip-scene{min-height:280px}.chip{width:150px;height:150px}section{padding:58px 0}.panel{padding:21px}.interest-list{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+<header><div class="wrap"><nav aria-label="Main navigation">
+  <a class="brand" href="#home"><span class="mark">µ</span> SRIJEN R</a>
+  <div class="navlinks"><a href="#about">About</a><a href="#project">Project</a><a href="#contact">Contact</a></div>
+</nav></div></header>
+
+<main>
+<section class="wrap hero" id="home">
+  <div>
+    <div class="eyebrow">Electronics • Communication • Innovation</div>
+    <h1>Ideas into<br><span>real-world impact.</span></h1>
+    <p>Hi, I'm <strong>SRIJEN R</strong>, a Bachelor of Engineering student in Electronics and Communication Engineering (ECE). I'm interested in electronics, communication, technology, innovation, and practical engineering solutions.</p>
+    <div class="actions"><a class="btn primary" href="#project">Explore My Project&nbsp; ↗</a><a class="btn secondary" href="#about">About Me</a></div>
+  </div>
+  <div class="chip-scene" aria-label="Decorative electronic microchip illustration">
+    <span class="float f1">ELECTRONICS / ECE</span><span class="float f2">IDEAS → INNOVATION</span>
+    <div class="chip"><div class="chip-label">ECE<small>ENGINEERING</small></div></div>
+  </div>
+</section>
+
+<section id="about"><div class="wrap">
+  <div class="section-head"><div class="eyebrow">01 / About me</div><h2>Curiosity meets engineering.</h2><p>Learning, exploring, and developing practical ideas through electronics and communication engineering.</p></div>
+  <div class="grid">
+    <div class="panel"><div class="mini">Profile</div><p>I'm pursuing a Bachelor of Engineering in Electronics and Communication Engineering. I enjoy exploring how electronic systems and communication technologies work, and I'm interested in applying what I learn to useful, real-world engineering solutions.</p></div>
+    <div class="panel"><div class="mini">Interests</div><div class="interest-list">
+      <div class="interest"><b>▦</b> Electronics</div><div class="interest"><b>⌁</b> Communication</div>
+      <div class="interest"><b>⌘</b> Technology</div><div class="interest"><b>✦</b> Innovation</div>
+      <div class="interest"><b>⚙</b> Practical engineering</div>
+    </div></div>
+  </div>
+</div></section>
+
+<section id="project"><div class="wrap">
+  <div class="section-head"><div class="eyebrow">02 / Featured project</div><h2>Building ideas that matter.</h2><p>My featured project focuses on safety in railway platform environments.</p></div>
+  <article class="panel project">
+    <div class="project-art">
+      <svg viewBox="0 0 360 220" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Railway platform safety barrier concept illustration">
+        <path d="M30 166H330M45 181H315" stroke="#56A8FF" stroke-width="4" stroke-linecap="round"/>
+        <path d="M65 165V73H295V165" stroke="#39E6D0" stroke-width="5" stroke-linecap="round"/>
+        <path d="M65 95H295M65 125H295" stroke="#39E6D0" stroke-width="3" stroke-dasharray="8 7"/>
+        <rect x="137" y="40" width="86" height="42" rx="7" fill="#12384A" stroke="#56A8FF" stroke-width="2"/>
+        <text x="180" y="57" text-anchor="middle" fill="#39E6D0" font-size="10" font-family="monospace">SAFETY</text>
+        <text x="180" y="70" text-anchor="middle" fill="#9BB0C7" font-size="9" font-family="monospace">BARRIER</text>
+        <path d="M180 82V95M110 95V125M250 95V125" stroke="#56A8FF" stroke-width="2"/>
+        <circle cx="65" cy="73" r="6" fill="#39E6D0"/><circle cx="295" cy="73" r="6" fill="#39E6D0"/>
+        <path d="M40 198H320" stroke="#39E6D0" stroke-width="1.5" stroke-dasharray="3 7" opacity=".6"/>
+      </svg>
+    </div>
+    <div class="project-copy"><div class="mini">Railway safety project</div><h3>Track Gaurd Nexus</h3><p><strong>Railway Platform Safety Barrier</strong> — a project focused on improving safety around railway platforms through a barrier-based concept. The project brings together engineering thinking and practical problem-solving to address platform safety.</p>
+      <div class="tags"><span>Railway Safety</span><span>Electronics</span><span>Engineering Design</span><span>Safety Innovation</span></div>
+    </div>
+  </article>
+</div></section>
+
+<section id="contact"><div class="wrap"><div class="panel contact">
+  <div class="eyebrow">03 / Contact</div><h2>Let's connect.</h2>
+  <p>Interested in electronics, communication technology, innovation, or practical engineering ideas? Feel free to reach out.</p>
+  <a class="btn primary" href="mailto:srijenn007@gmail.com">srijenn007@gmail.com&nbsp; ↗</a>
+</div></div></section>
+</main>
+<footer><div class="wrap">© 2026 SRIJEN R · Electronics &amp; Communication Engineering Portfolio</div></footer>
+</body>
+</html>
